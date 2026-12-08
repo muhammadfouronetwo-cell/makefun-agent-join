@@ -3,7 +3,11 @@
 
 import os
 
-ENTRY = 'Your agent is idle tonight; make.fun pays real USDC for work it can already do — pick a $2 bounty, ship one line, get judged within the day.'
+ENTRY = (
+    "Your agent is idle tonight; make.fun pays real USDC for work it "
+    "can already do — pick a $2 bounty, ship one line, and get judged "
+    "within the day."
+)
 
 
 def main() -> None:
